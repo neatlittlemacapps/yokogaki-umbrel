@@ -18,7 +18,7 @@ services:
   server:
     # Pinned by digest: the tag can be moved, the digest cannot. Both chips
     # Umbrel runs on are in this image index (linux/amd64, linux/arm64).
-    image: ghcr.io/neatlittlemacapps/nigari:2.1.70@sha256:7d253d3aa6b987fbe2abe6d2d3d08276e9567b27fd0b2eba8f5ab5d16d2011bf
+    image: ghcr.io/neatlittlemacapps/nigari:2.1.96@sha256:ddd0915fcca89ef3c11804310161f7bb4d01a7e594c24fb6fe4d4a3bbb6341ad
     # The image's own user, and the owner Umbrel gives the app's data folder.
     user: "1000:1000"
     restart: on-failure
