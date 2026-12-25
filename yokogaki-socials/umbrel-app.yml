@@ -24,7 +24,7 @@ repo: https://github.com/neatlittlemacapps/yokogaki-socials
 support: https://github.com/neatlittlemacapps/yokogaki-socials/issues
 icon: https://raw.githubusercontent.com/neatlittlemacapps/yokogaki-umbrel/main/yokogaki-socials/icon.svg
 gallery: []
-releaseNotes: ""
+releaseNotes: "First version."
 dependencies: []
 path: ""
 defaultUsername: ""
