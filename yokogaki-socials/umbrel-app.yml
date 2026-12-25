@@ -1,0 +1,32 @@
+manifestVersion: 1
+id: yokogaki-socials
+name: Yokogaki socials
+tagline: Instagram posts and reels for Yokogaki and Stationery Store Stories
+category: social
+version: "1.0.0"
+port: 8430
+description: >-
+  Two post creators in one app. Make Yokogaki carousels and reels from
+  templates, photos and campaigns, and make carousels, covers and cards for the
+  podcast Stationery Store Stories.
+
+
+  Everything you make is kept in one database in this app's data folder on your
+  Umbrel. Under Settings you can download a backup of all of it, or add one.
+
+
+  To let an AI assistant work with your decks, make a key under Settings, AI
+  assistant (MCP). The assistant uses that key instead of Umbrel's sign-in, so
+  keep it to yourself.
+developer: neatlittlemacapps
+website: https://github.com/neatlittlemacapps/yokogaki-socials
+repo: https://github.com/neatlittlemacapps/yokogaki-socials
+support: https://github.com/neatlittlemacapps/yokogaki-socials/issues
+icon: https://raw.githubusercontent.com/neatlittlemacapps/yokogaki-umbrel/main/yokogaki-socials/icon.svg
+gallery: []
+releaseNotes: ""
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: neatlittlemacapps
