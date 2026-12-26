@@ -19,9 +19,9 @@ description: >-
   workspace that holds your tasks. The token, your focus history and settings
   stay in this app's data folder on your Umbrel.
 developer: neatlittlemacapps
-website: https://github.com/neatlittlemacapps/taskos
-repo: https://github.com/neatlittlemacapps/taskos
-support: https://github.com/neatlittlemacapps/taskos/issues
+website: https://github.com/neatlittlemacapps/deskos
+repo: https://github.com/neatlittlemacapps/deskos
+support: https://github.com/neatlittlemacapps/deskos/issues
 icon: https://raw.githubusercontent.com/neatlittlemacapps/yokogaki-umbrel/main/yokogaki-deskos/icon.svg
 gallery: []
 releaseNotes: "First version."

@@ -12,7 +12,7 @@ services:
 
   server:
     # TODO: add @sha256:<digest> from the release notes of v0.1.0.
-    image: ghcr.io/neatlittlemacapps/taskos:0.1.0
+    image: ghcr.io/neatlittlemacapps/deskos:0.1.0
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 30s
