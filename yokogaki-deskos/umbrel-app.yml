@@ -3,7 +3,7 @@ id: yokogaki-deskos
 name: DeskOS
 tagline: Today's shortlist from nigari, on your phone and your desk
 category: files
-version: "0.1.0"
+version: "0.2.0"
 port: 8440
 description: >-
   DeskOS keeps today's shortlist in view. Tag a few tasks "desk" in nigari, pick
@@ -24,7 +24,10 @@ repo: https://github.com/neatlittlemacapps/deskos
 support: https://github.com/neatlittlemacapps/deskos/issues
 icon: https://raw.githubusercontent.com/neatlittlemacapps/yokogaki-umbrel/main/yokogaki-deskos/icon.svg
 gallery: []
-releaseNotes: "First version."
+releaseNotes: >-
+  The matrix now shows one icon for what is going on, and the LCD shows how far
+  along it is. New features to move through: icon of the day with an icon
+  builder, day clock, countdown, pick for me and weather.
 dependencies: []
 path: ""
 defaultUsername: ""
