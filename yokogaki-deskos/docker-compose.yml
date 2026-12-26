@@ -1,0 +1,26 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: yokogaki-deskos_server_1
+      APP_PORT: 8440
+      # Umbrel's sign-in stays in front of everything except the address of the
+      # desk display. The display cannot sign in to Umbrel, so the app checks
+      # its token there. Until a token is made on the page, that address is off.
+      PROXY_AUTH_WHITELIST: "/api/device/*"
+
+  server:
+    # TODO: add @sha256:<digest> from the release notes of v0.1.0.
+    image: ghcr.io/neatlittlemacapps/taskos:0.1.0
+    user: "1000:1000"
+    restart: on-failure
+    stop_grace_period: 30s
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    environment:
+      DESKOS_ADDR: ":8440"
+      DESKOS_DATA: "/data"
+      # Umbrel's sign-in is in front, so DeskOS asks for no password of its own.
+      DESKOS_AUTH: "umbrel"
+      TZ: "Europe/Brussels"

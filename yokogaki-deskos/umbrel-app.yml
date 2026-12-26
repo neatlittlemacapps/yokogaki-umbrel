@@ -1,0 +1,32 @@
+manifestVersion: 1
+id: yokogaki-deskos
+name: DeskOS
+tagline: Today's shortlist from nigari, on your phone and your desk
+category: files
+version: "0.1.0"
+port: 8440
+description: >-
+  DeskOS keeps today's shortlist in view. Tag a few tasks "desk" in nigari, pick
+  the one you are working on, and it stays on the page and on a small desk
+  display, with a focus timer if you want one.
+
+
+  nigari stays the only home of your tasks. DeskOS marks the task you pick as
+  Doing and, once you confirm it, as Done.
+
+
+  First start: open DeskOS and paste a nigari token with write access to the
+  workspace that holds your tasks. The token, your focus history and settings
+  stay in this app's data folder on your Umbrel.
+developer: neatlittlemacapps
+website: https://github.com/neatlittlemacapps/taskos
+repo: https://github.com/neatlittlemacapps/taskos
+support: https://github.com/neatlittlemacapps/taskos/issues
+icon: https://raw.githubusercontent.com/neatlittlemacapps/yokogaki-umbrel/main/yokogaki-deskos/icon.svg
+gallery: []
+releaseNotes: "First version."
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: neatlittlemacapps
