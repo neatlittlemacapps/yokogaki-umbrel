@@ -11,8 +11,9 @@ services:
       PROXY_AUTH_WHITELIST: "/api/device/*"
 
   server:
-    # TODO: add @sha256:<digest> from the release notes of v0.1.0.
-    image: ghcr.io/neatlittlemacapps/deskos:0.1.0
+    # Pinned by digest: the tag can be moved, the digest cannot. The image
+    # holds both chips Umbrel runs on (linux/amd64, linux/arm64).
+    image: ghcr.io/neatlittlemacapps/deskos:0.1.0@sha256:2cacdaf3361b49414346d2453ece8fc0e418e3cf1657b8f8d5c254d6b8757199
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 30s
