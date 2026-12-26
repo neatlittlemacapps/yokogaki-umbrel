@@ -3,7 +3,7 @@ id: yokogaki-deskos
 name: DeskOS
 tagline: Today's shortlist from nigari, on your phone and your desk
 category: files
-version: "0.3.0"
+version: "0.4.0"
 port: 8440
 description: >-
   DeskOS keeps today's shortlist in view. Tag a few tasks "desk" in nigari, pick
@@ -25,9 +25,9 @@ support: https://github.com/neatlittlemacapps/deskos/issues
 icon: https://raw.githubusercontent.com/neatlittlemacapps/yokogaki-umbrel/main/yokogaki-deskos/icon.svg
 gallery: []
 releaseNotes: >-
-  Icons can move now: add frames and pick a speed in the icon builder. New
-  feature: an 8-ball that answers your questions. The nudge arrow no longer
-  covers a feature you are looking at.
+  New: a clock with seconds, and alarms you set on the page, once or on chosen
+  days, with snooze. Until the desk display has its buzzer, an alarm only sounds
+  on the DeskOS page while it is open.
 dependencies: []
 path: ""
 defaultUsername: ""
