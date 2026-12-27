@@ -3,7 +3,7 @@ id: yokogaki-deskos
 name: DeskOS
 tagline: Today's shortlist from nigari, on your phone and your desk
 category: files
-version: "0.4.0"
+version: "0.5.0"
 port: 8440
 description: >-
   DeskOS keeps today's shortlist in view. Tag a few tasks "desk" in nigari, pick
@@ -25,9 +25,10 @@ support: https://github.com/neatlittlemacapps/deskos/issues
 icon: https://raw.githubusercontent.com/neatlittlemacapps/yokogaki-umbrel/main/yokogaki-deskos/icon.svg
 gallery: []
 releaseNotes: >-
-  New: a clock with seconds, and alarms you set on the page, once or on chosen
-  days, with snooze. Until the desk display has its buzzer, an alarm only sounds
-  on the DeskOS page while it is open.
+  Every feature now has the same controls: left and right change feature, up and
+  down change view, OK does the main thing and holding OK opens the options.
+  New: a focus garden, habits and seven clock faces. Clock and Day clock are now
+  one feature, and Countdown is called Days to go.
 dependencies: []
 path: ""
 defaultUsername: ""
