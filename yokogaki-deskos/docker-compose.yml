@@ -13,7 +13,7 @@ services:
   server:
     # Pinned by digest: the tag can be moved, the digest cannot. The image
     # holds both chips Umbrel runs on (linux/amd64, linux/arm64).
-    image: ghcr.io/neatlittlemacapps/deskos:0.5.1@sha256:b893621cf3d7ae3b51af8698047b0fb8bf098d2e5054cf6319681b972ec2d2cf
+    image: ghcr.io/neatlittlemacapps/deskos:0.6.0@sha256:81b10f9624616aa2bbd043c55392b55de2e3e539b71f01fd2cfefae4ed574aaa
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 30s

@@ -3,7 +3,7 @@ id: yokogaki-deskos
 name: DeskOS
 tagline: Today's shortlist from nigari, on your phone and your desk
 category: files
-version: "0.5.1"
+version: "0.6.0"
 port: 8440
 description: >-
   DeskOS keeps today's shortlist in view. Tag a few tasks "desk" in nigari, pick
@@ -25,7 +25,8 @@ support: https://github.com/neatlittlemacapps/deskos/issues
 icon: https://raw.githubusercontent.com/neatlittlemacapps/yokogaki-umbrel/main/yokogaki-deskos/icon.svg
 gallery: []
 releaseNotes: >-
-  Holding OK now works with a finger, also when it slips a little.
+  New: Settings, the last stop with left and right. Choose icons, sounds, focus times, brightness and features with the arrows and OK.
+  Holding OK on a feature gives more options too, such as its place, alarm names, new habits and the mood of the 8-ball.
 dependencies: []
 path: ""
 defaultUsername: ""
