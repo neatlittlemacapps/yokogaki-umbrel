@@ -5,10 +5,11 @@ services:
     environment:
       APP_HOST: yokogaki-deskos_server_1
       APP_PORT: 8440
-      # Umbrel's sign-in stays in front of everything except the address of the
-      # desk display. The display cannot sign in to Umbrel, so the app checks
-      # its token there. Until a token is made on the page, that address is off.
-      PROXY_AUTH_WHITELIST: "/api/device/*"
+      # Umbrel's sign-in stays in front of everything except the addresses of the
+      # desk display and of Claude (MCP). Those two cannot sign in to Umbrel, so
+      # the app checks a token there, a different one for each. Until a token is
+      # made on the page, its address is off.
+      PROXY_AUTH_WHITELIST: "/api/device/*,/mcp"
 
   server:
     # Pinned by digest: the tag can be moved, the digest cannot. The image
